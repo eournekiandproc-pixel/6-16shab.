@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6-րդ դասարան | Էլեկտրոնային աղյուսակներ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+
+    <header class="hero">
+      <div class="logo">📊</div>
+      <h1>Ամփոփիչ աշխատանք</h1>
+      <p>6-րդ դասարան | Թվային գրագիտություն և համակարգչային գիտություն</p>
+      <h2>Թեմա. Էլեկտրոնային աղյուսակներ</h2>
+      <p class="subtitle">Էլեկտրոնային աղյուսակների պատմությունը և կիրառման առանձնահատկությունները</p>
+    </header>
+
+    <section class="student card">
+      <h2>👩‍🎓 Սովորողի տվյալներ</h2>
+      <div class="student-grid">
+        <label>Անուն, ազգանուն
+          <input id="studentName" type="text" placeholder="Մուտքագրիր անունդ">
+        </label>
+        <label>Դասարան
+          <input id="studentClass" type="text" placeholder="Մուտքագչիր դասարանդ ">
+        </label>
+        <label>Ամսաթիվ
+          <input id="studentDate" type="date">
+        </label>
+      </div>
+    </section>
+
+    <section class="timer-panel card">
+      <div>
+        <span>⏱ Մնացած ժամանակը</span>
+        <strong id="timer">45:00</strong>
+      </div>
+      <div>
+        <span>Պատասխանված հարցեր</span>
+        <strong id="progress">0 / 10</strong>
+      </div>
+      <div class="timer-actions">
+        <button id="startBtn" class="btn secondary">Սկսել ժամաչափը</button>
+      </div>
+    </section>
+
+    <section class="rules card">
+      <h3>📌 Աշխատանքի կանոնները</h3>
+      <ul>
+        <li>Ուշադիր կարդա յուրաքանչյուր հարցը։</li>
+        <li>Թեստային հարցերից յուրաքանչյուրն ունի մեկ ճիշտ պատասխան։</li>
+        <li>Յուրաքանչյուր ճիշտ թեստային պատասխան՝ 1 միավոր։</li>
+        <li>Կատարիր բոլոր 5 գործնական առաջադրանքները։</li>
+        <li>Գործնական առաջադրանքները գնահատվում են առանձին։</li>
+        <li>Աշխատանքն ավարտելուց հետո սեղմիր «Ավարտել և գնահատվել» կոճակը։</li>
+      </ul>
+    </section>
+
+    <section class="section-heading">
+      <span class="number">01</span>
+      <div>
+        <h2>📚 Գիտելիքների ստուգում</h2>
+        <p>Էլեկտրոնային աղյուսակների պատմություն և տեսակներ</p>
+      </div>
+    </section>
+
+    <section id="questionsContainer" class="questions"></section>
+
+    <section class="section-heading">
+      <span class="number">02</span>
+      <div>
+        <h2>⚡ Գործնական առաջադրանքներ</h2>
+        <p>Կիրառիր գիտելիքներդ տարբեր իրավիճակներում</p>
+      </div>
+    </section>
+
+    <section id="practicalContainer" class="practicals"></section>
+
+    <section class="finish card">
+      <h2>🏁 Ավարտիր աշխատանքը</h2>
+      <p>Ստուգիր պատասխաններդ և ստացիր արդյունքը։</p>
+      <button id="finishBtn" class="btn primary">Ավարտել և գնահատվել</button>
+      <button id="printBtn" class="btn print">🖨 Տպել ամբողջ աշխատանքը</button>
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+
+    <footer>
+      Տվյալները դարձնում ենք գիտելիք, գիտելիքը՝ լուծում։
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
